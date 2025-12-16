@@ -12,8 +12,8 @@ const DEFAULT_NAVIGATION = {
   ctaText: 'Get Started',
   ctaHref: '/contact',
   menuItems: [
-    { label: 'Hero', href: '#hero', icon: 'Zap' },
-    { label: 'Features', href: '#features', icon: 'Settings' },
+    { label: 'Home', href: '/', icon: 'Zap' },
+    { label: 'Pricing', href: '/pricing', icon: 'Settings' },
   ],
 } as const;
 
